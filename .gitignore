@@ -1,0 +1,19 @@
+# local / temp
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# do NOT ignore lockfiles — they are required for reproducibility
+# lazy-lock.json
+# lazyvim.json
